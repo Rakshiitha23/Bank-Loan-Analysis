@@ -1,4 +1,4 @@
-### 🏦 Bank Loan Analytics | Python • MYSQL • Power BI
+# 🏦 Bank-Loan-Analysis | Python • MYSQL • Power BI
 
 
 An end-to-end data analytics project examining **38,576 financial loan applications** from 2021. This project demonstrates a complete ETL and analytics workflow—from raw data cleaning and feature engineering in **Python**, to risk and KPI modeling in **MySQL**, to an interactive multi-page dashboard in **Power BI**.
